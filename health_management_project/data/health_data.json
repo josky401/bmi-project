@@ -1,0 +1,12 @@
+[
+    {
+        "id_num": "1",
+        "name": "조하늘",
+        "birth_year": 2007,
+        "gender": "남",
+        "height": 170.0,
+        "weight": 70.0,
+        "bmi": 24.22,
+        "obesity_status": "비만 전단계"
+    }
+]
